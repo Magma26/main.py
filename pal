@@ -1,0 +1,13 @@
+meme_dict = {    
+            "CRINGE": "Algo excepcionalmente raro o embarazoso",
+            "LOL": "Una respuesta común a algo gracioso",
+            "ROFL": "una respuesta a una broma",
+            "SHEESH": "desaprobacion",
+            "CREEPY": "algo que asusta, algo siniestro",
+            "AGGRO": "ponerse agresivo"
+            }
+word = input("Escribe una palabra que no entiendas (¡con mayúsculas!): ")
+if word in meme_dict.keys():
+    print(meme_dict[word])
+else:
+    print ("no encontramos esa palabra LAL")
